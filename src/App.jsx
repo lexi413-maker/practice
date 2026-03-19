@@ -5,7 +5,7 @@ export default function App() {
         <div className="overlay" />
         <div className="hero-content">
           <p className="eyebrow">CULTURE · BUSINESS · BESPOKE</p>
-          <h1>China, curated around your purpose.</h1>
+          <h1>China, planned around your needs.</h1>
           <p className="subcopy">
             From cultural journeys and wellness routes to factory visits, trade fairs,
             and custom multi-city plans, we help overseas visitors access the right opportunities in China.
